@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "d23ed763a337f53b",
+    "type": "split",
+    "children": [
+      {
+        "id": "7e322efd79b9d538",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6774854d1a496bc9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "90-Meta/92-MOC/MOC-Home.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MOC-Home"
+            }
+          },
+          {
+            "id": "3d348c0e161ee72f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "850056057081fa6c",
+    "type": "split",
+    "children": [
+      {
+        "id": "ef2a4d506a6cfa5e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "77c5437d12d2a563",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "File explorer"
+            }
+          },
+          {
+            "id": "91c56dfcabfa05f9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "ค้นหา"
+            }
+          },
+          {
+            "id": "2a5aa8b34fff314b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "บุ๊กมาร์ก"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0071188492e302fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "8396be3df88e6ef4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2727533389c2b642",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "แบ็คลิงค์ของ README"
+            }
+          },
+          {
+            "id": "ea5e8eea4032c684",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "ลิงค์ขาออกของ README"
+            }
+          },
+          {
+            "id": "5ecca0d3456a5076",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "แท็ก"
+            }
+          },
+          {
+            "id": "16b08fce2e7fad64",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "คุณสมบัติทั้งหมด"
+            }
+          },
+          {
+            "id": "9268b7d6fa2affe2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "โครงเรื่องของ README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:เปิด quick switcher": false,
+      "graph:เปิดมุมมองกราฟ": false,
+      "canvas:สร้างผืนผ้าใบใหม่": false,
+      "daily-notes:เปิดโน้ตของวันนี้": false,
+      "templates:แทรกเทมเพลต": false,
+      "command-palette:เปิดกระดานคำสั่ง": false,
+      "bases:สร้างฐานใหม่": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "3d348c0e161ee72f",
+  "lastOpenFiles": [
+    "90-Meta/92-MOC/MOC-Home.md",
+    "README.md",
+    "90-Meta/91-Templates/T-Trade-Log.md",
+    "90-Meta/91-Templates/T-Decision-Log.md",
+    "90-Meta/91-Templates/T-Company-Analysis.md",
+    "90-Meta/91-Templates/T-Book-Note.md",
+    "90-Meta/91-Templates/T-Monthly-Review.md",
+    "ยินดีต้อนรับ.md",
+    "80-Sources/desktop.ini",
+    "70-Planning/74-Insurance/desktop.ini",
+    "60-Journal/64-Lessons-Learned/desktop.ini",
+    "50-Portfolio/desktop.ini",
+    "30-Research/35-Crypto/desktop.ini",
+    "30-Research/31-Companies/desktop.ini",
+    "90-Meta/93-Dashboards",
+    "90-Meta/92-MOC",
+    "90-Meta/91-Templates",
+    "90-Meta"
+  ]
+}
