@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "80-Sources/86-Courses/ห้องเรียนนักลงทุน/09-การอ่านและวิเคราะห์งบการเงินภาคปฏิบัติ (กรณีศึกษาบริษัท MP).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "09-การอ่านและวิเคราะห์งบการเงินภาคปฏิบัติ (กรณีศึกษาบริษัท MP)"
             }
           }
         ],
@@ -202,12 +202,24 @@
   "active": "3d348c0e161ee72f",
   "lastOpenFiles": [
     "90-Meta/92-MOC/MOC-Home.md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน/09-การอ่านและวิเคราะห์งบการเงินภาคปฏิบัติ (กรณีศึกษาบริษัท MP).md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน/08-เครื่องมือวิเคราะห์งบการเงินและอัตราส่วนทางการเงิน.md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน/07-การวิเคราะห์หลักทรัพย์และงบการเงินของบริษัทจดทะเบียน.md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน/06-หุ้นสามัญ — หลักทรัพย์พื้นฐานเพื่อการลงทุน.md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน/05-การแปลงเป้าหมายชีวิตสู่เป้าหมายทางการเงิน.md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน/04-สินทรัพย์ลงทุน ผลตอบแทน และความเสี่ยง.md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน/03-การจัดพอร์ตตามเป้าหมายและมูลค่าเงินตามเวลา.md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน/02-การแปลงเป้าหมายชีวิตสู่เป้าหมายทางการเงิน.md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน/01-การวางแผนการเงินเพื่อชีวิต.md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน/ยังไม่ได้ตั้งชื่อยังไม่ได้ตั้งชื่อยังไม่ได้ตั้งชื่อ.md",
     "README.md",
+    "80-Sources/86-Courses/ห้องเรียนนักลงทุน",
+    "80-Sources/86-Courses",
     "90-Meta/91-Templates/T-Trade-Log.md",
+    "90-Meta/91-Templates/T-Monthly-Review.md",
     "90-Meta/91-Templates/T-Decision-Log.md",
     "90-Meta/91-Templates/T-Company-Analysis.md",
     "90-Meta/91-Templates/T-Book-Note.md",
-    "90-Meta/91-Templates/T-Monthly-Review.md",
     "ยินดีต้อนรับ.md",
     "80-Sources/desktop.ini",
     "70-Planning/74-Insurance/desktop.ini",
@@ -216,8 +228,6 @@
     "30-Research/35-Crypto/desktop.ini",
     "30-Research/31-Companies/desktop.ini",
     "90-Meta/93-Dashboards",
-    "90-Meta/92-MOC",
-    "90-Meta/91-Templates",
-    "90-Meta"
+    "90-Meta/92-MOC"
   ]
 }
